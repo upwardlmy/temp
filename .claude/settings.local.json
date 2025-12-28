@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python manage.py runserver)",
+      "Bash(npm run dev)",
+      "Bash(npm install)",
+      "Bash(python manage.py shell -c \"from dvjiudian.models import Pinglun; print\\(''Total comments:'', Pinglun.objects.count\\(\\)\\); print\\(''Pending comments:'', Pinglun.objects.filter\\(is_shenhe=''待审核''\\).count\\(\\)\\); print\\(''Latest 3 comments:''\\); for p in Pinglun.objects.all\\(\\).order_by\\(''-id''\\)[:3]: print\\(f''  ID:{p.id}, Status:{p.is_shenhe}, Content:{p.neirong[:20]}...''\\)\")",
+      "Bash(python check_comments.py)",
+      "Bash(curl -X GET \"http://127.0.0.1:8000/django_vue_jiudian/pl/?pageNum=1&pageSize=10\")",
+      "Bash(git init)",
+      "Bash(git add .)"
+    ]
+  }
+}
